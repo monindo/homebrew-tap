@@ -1,9 +1,9 @@
 class S7 < Formula
   desc "Read, write and simulate SIMATIC S7 CPUs"
   homepage "https://github.com/monindo/s7comm-cli"
-  url "https://maven.monindo.com/com/monindo/protocol/s7comm-cli/0.2.0/bin/s7comm-cli/s7comm-cli-0.2.0-macos-arm64.tar.gz"
-  version "0.2.0"
-  sha256 "45bf517ebb175c6bd0b0cfeb47845596840212b57ead9b5ce87bc9a56b66f7c5"
+  url "https://maven.monindo.com/com/monindo/protocol/s7comm-cli/0.2.1/bin/s7comm-cli/s7comm-cli-0.2.1-macos-arm64.tar.gz"
+  version "0.2.1"
+  sha256 "6d034154b0c332f17c2a937564ae0a2b7e390afb10b1f754e30527d568db2dc1"
   # s7comm-cli: AGPL-3.0-only. The Java runtime in the archive (OpenJDK): GPL-2.0 with the Classpath Exception.
   license all_of: [
     "AGPL-3.0-only",
