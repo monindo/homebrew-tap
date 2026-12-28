@@ -1,9 +1,9 @@
 class Modbus < Formula
   desc "Read, write, scan and simulate Modbus devices"
   homepage "https://github.com/monindo/modbus-cli"
-  url "https://maven.monindo.com/com/monindo/protocol/modbus-cli/0.2.0/bin/modbus-cli/modbus-cli-0.2.0-macos-arm64.tar.gz"
-  version "0.2.0"
-  sha256 "5b938036e2d20e8838a9ac35602f9f8ed949f48c81174699d13349b0dd5434bd"
+  url "https://maven.monindo.com/com/monindo/protocol/modbus-cli/0.2.1/bin/modbus-cli/modbus-cli-0.2.1-macos-arm64.tar.gz"
+  version "0.2.1"
+  sha256 "478c3b4ff2e47f6ccdbc95f42744ea84f36a6b83c1f4334763af0f62fbbc9462"
   # modbus-cli: AGPL-3.0-only. The Java runtime in the archive (OpenJDK): GPL-2.0 with the Classpath Exception.
   license all_of: [
     "AGPL-3.0-only",
