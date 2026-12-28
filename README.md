@@ -9,6 +9,6 @@ Command-line tools of Monindo for macOS on Apple Silicon.
 | [modbus](https://github.com/monindo/modbus-cli) | `brew install monindo/tap/modbus` | Read, write, scan and simulate Modbus devices |
 | [s7](https://github.com/monindo/s7comm-cli) | `brew install monindo/tap/s7` | Read, write and simulate SIMATIC S7 CPUs |
 
-Each tool brings its own Java runtime. You need the Apple Command Line Tools (`xcode-select --install`).
+You do not need to install Java. You need the Apple Command Line Tools (`xcode-select --install`).
 
 Update a tool with `brew update` and `brew upgrade <tool>`, for example `brew upgrade ethip`.
