@@ -1,9 +1,9 @@
 class Bacnet < Formula
   desc "Discover, read, write and simulate BACnet devices"
   homepage "https://github.com/monindo/bacnet-cli"
-  url "https://maven.monindo.com/com/monindo/protocol/bacnet-cli/0.2.0/bin/bacnet-cli/bacnet-cli-0.2.0-macos-arm64.tar.gz"
-  version "0.2.0"
-  sha256 "6a2dd4b2c82b213b416db0413c13c63a842fcbd26ace474213050c33feb0b7b9"
+  url "https://maven.monindo.com/com/monindo/protocol/bacnet-cli/0.2.1/bin/bacnet-cli/bacnet-cli-0.2.1-macos-arm64.tar.gz"
+  version "0.2.1"
+  sha256 "b848abfa855459b5ec4fa4ee42e059ec5c9ed9fb6f0af8e5526fbb7547ecbb64"
   # bacnet-cli: AGPL-3.0-only. The Java runtime in the archive (OpenJDK): GPL-2.0 with the Classpath Exception.
   license all_of: [
     "AGPL-3.0-only",
